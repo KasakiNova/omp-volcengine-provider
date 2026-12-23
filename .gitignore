@@ -1,0 +1,7 @@
+agent_tmp/
+node_modules/
+.env
+.env.*
+/*.xlsx
+/seedream-flash-test.png
+*.tgz
